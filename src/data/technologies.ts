@@ -1,3 +1,5 @@
+import { Code, Database, Palette, Terminal, type LucideIcon } from "lucide-react";
+
 interface TechnologyBadge {
   name: string;
   src: string;
@@ -5,14 +7,14 @@ interface TechnologyBadge {
 
 interface TechnologyGroup {
   title: string;
-  icon: string;
+  icon: LucideIcon;
   badges: TechnologyBadge[];
 }
 
 export const technologyGroups: TechnologyGroup[] = [
   {
     title: "Front-end",
-    icon: "⌘",
+    icon: Code,
     badges: [
       {
         name: "HTML5",
@@ -70,7 +72,7 @@ export const technologyGroups: TechnologyGroup[] = [
   },
   {
     title: "Back-end & dados",
-    icon: "{ }",
+    icon: Database,
     badges: [
       {
         name: "Node.js",
@@ -120,7 +122,7 @@ export const technologyGroups: TechnologyGroup[] = [
   },
   {
     title: "Ambiente & ferramentas",
-    icon: "↗",
+    icon: Terminal,
     badges: [
       {
         name: "Git",
@@ -166,7 +168,7 @@ export const technologyGroups: TechnologyGroup[] = [
   },
   {
     title: "Design",
-    icon: "✳",
+    icon: Palette,
     badges: [
       {
         name: "Figma",

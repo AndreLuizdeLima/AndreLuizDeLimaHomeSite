@@ -14,14 +14,14 @@ export default function Technologies() {
             Tecnologias & ferramentas<span className="accent">.</span>
           </h2>
         </div>
-        <span className="section-index" aria-hidden="true">
-          / 01
-        </span>
       </div>
-      {technologyGroups.map(({ title, icon, badges }) => (
+      {technologyGroups.map(({ title, icon: Icon, badges }) => (
         <div className="tech-row" key={title}>
           <h3>
-            <span aria-hidden="true">{icon}</span> {title}
+            <span aria-hidden="true">
+              <Icon size={16} style={{ verticalAlign: "text-bottom" }} />
+            </span>{" "}
+            {title}
           </h3>
           <ul className="tags">
             {badges.map(({ name, src }) => (

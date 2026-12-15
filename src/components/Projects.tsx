@@ -10,26 +10,25 @@ export default function Projects() {
           </h2>
         </div>
         <p className="section-description">
-          Um produto em construção e exemplos de projetos que podemos explorar
-          juntos.
+          Conheça o Fluxo ERP e o Projeto Rumo, ambos em desenvolvimento, e
+          explore ideias de soluções para o seu negócio.
         </p>
       </div>
-      <article className="product">
+      <article className="product product-fluxo">
         <div>
           <span className="status">Em desenvolvimento</span>
           <h3>
             Fluxo ERP<span className="accent">.</span>
           </h3>
           <p>
-            O Fluxo ERP reúne os processos essenciais da gestão financeira:
-            contas a pagar e a receber, movimentações financeiras e controle
-            por centro de custo, em uma experiência integrada.
+            O Fluxo ERP terá quatro módulos integrados para a gestão
+            empresarial: Financeiro, Fiscal, Folha de Pagamento e Contábil.
           </p>
           <p className="muted">
-            Organize pagamentos e recebimentos, acompanhe entradas e saídas e
-            distribua receitas e despesas por centro de custo. Mais clareza
-            sobre os compromissos e os recursos do negócio para apoiar as
-            decisões do dia a dia.
+            O módulo financeiro já inclui contas a pagar e a receber,
+            movimentações financeiras, controle por centro de custo e
+            acompanhamento do fluxo de caixa. Os módulos Fiscal, Folha de
+            Pagamento e Contábil estão em desenvolvimento.
           </p>
           <a className="text-link" href="#contato">
             Conversar sobre o Fluxo ERP
@@ -45,7 +44,31 @@ export default function Projects() {
           />
         </div>
       </article>
-      <p className="ideas-label">Outras soluções que podemos desenvolver para seu negócio</p>
+      <article className="product">
+        <div>
+          <span className="status">Em desenvolvimento</span>
+          <h3>
+            Projeto Rumo<span className="accent">.</span>
+          </h3>
+          <p>
+            O Rumo será um gerenciador de finanças pessoais para organizar
+            contas e carteiras, registrar receitas e despesas por categoria e
+            acompanhar saldos e resumos financeiros.
+          </p>
+        </div>
+        <div className="product-mark">
+          <img
+            src="/images/rumo-app-color-full.png"
+            alt="Rumo — Finanças Pessoais"
+            width="1351"
+            height="353"
+            loading="lazy"
+          />
+        </div>
+      </article>
+      <p className="ideas-label">
+        Outras soluções que podemos desenvolver para seu negócio
+      </p>
       <div className="ideas-grid">
         <article>
           <h3>Painel de indicadores</h3>

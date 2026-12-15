@@ -32,11 +32,11 @@ export default function Contact() {
           LinkedIn
         </a>
         <a
-          href="https://www.instagram.com/andreluizpbbr/"
+          href="https://github.com/AndreLuizdeLima"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Instagram
+          GitHub
         </a>
       </div>
     </section>
