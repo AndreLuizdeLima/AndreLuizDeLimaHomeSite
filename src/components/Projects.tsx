@@ -58,7 +58,7 @@ export default function Projects() {
         </div>
         <div className="product-mark">
           <img
-            src="/images/rumo-app-color-full.png"
+            src="/images/rumo-app-color-full-new.png"
             alt="Rumo — Finanças Pessoais"
             width="1351"
             height="353"
