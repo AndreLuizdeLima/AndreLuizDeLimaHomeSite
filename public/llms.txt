@@ -1,0 +1,14 @@
+# Andre Luiz de Lima · Consultoria e Tecnologia
+
+> Portfólio de Andre Luiz de Lima, com serviços de consultoria em TI e desenvolvimento de soluções para empresas.
+
+Os serviços incluem consultoria em TI, BI e dashboards, engenharia de dados, automação de processos, software sob encomenda e produtos customizáveis.
+
+Fluxo ERP, voltado à gestão empresarial, e Projeto Rumo, voltado a finanças pessoais, estão em desenvolvimento.
+
+## Seções do portfólio
+
+- [Sobre](/#sobre)
+- [Serviços](/#servicos)
+- [Projetos](/#projetos)
+- [Contato](/#contato)
