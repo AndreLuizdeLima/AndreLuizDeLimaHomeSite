@@ -21,21 +21,3 @@ O portfólio também apresenta exemplos de soluções sob encomenda, como painé
 ## Contato
 
 O site disponibiliza links para e-mail, WhatsApp, LinkedIn e GitHub.
-
-## Executar localmente
-
-O site é estático e foi construído com React, TypeScript e Vite. Use Node.js 22.12+ e npm.
-
-```bash
-npm ci
-npm run dev
-```
-
-Para gerar e visualizar o build de produção, execute:
-
-```bash
-npm run build
-npm run preview
-```
-
-O build gera os arquivos estáticos em `dist/`, incluindo `robots.txt` e `llms.txt`. O HTML inclui a tag do Google Tag Manager.
